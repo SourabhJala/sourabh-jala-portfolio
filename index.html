@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sourabh Jala | VAPT &amp; Penetration Testing Portfolio</title>
+  <meta name="description" content="Portfolio of Sourabh Jala - Cybersecurity student focused on VAPT, Web &amp; Network Penetration Testing, vulnerability assessment, and offensive security. Delhi, India.">
+  <meta name="author" content="Sourabh Jala">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. NAVIGATION
+       ========================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand" aria-label="Sourabh Jala Home">
+        <span class="brand-bracket">&lt;</span>
+        <span class="brand-name">Sourabh Jala</span>
+        <span class="brand-bracket">/&gt;</span>
+        <span class="brand-tag">VAPT</span>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link">Education &amp; Certs</a></li>
+          <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         2. HERO SECTION
+         ========================================================================= -->
+    <section class="hero-section" id="hero">
+      <!-- Subtle CSS-animated background grid -->
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge fade-in">
+            <span class="pulse-indicator"></span>
+            <span>Delhi, India &bull; Seeking Entry-Level VAPT / Penetration Tester Role</span>
+          </div>
+
+          <h1 class="hero-title fade-in">
+            Hi, I'm <span class="highlight">Sourabh Jala</span>
+          </h1>
+
+          <h2 class="hero-subtitle fade-in">
+            Cybersecurity Student | VAPT &amp; Offensive Security
+          </h2>
+
+          <p class="hero-tagline fade-in">
+            Hands-on experience in Web &amp; Network Penetration Testing, CVE vulnerability assessment, and CTF competitions. Proficient with Burp Suite, Nmap, Wireshark, ffuf, and Kali Linux.
+          </p>
+
+          <div class="hero-actions fade-in">
+            <!-- Link to resume PDF in assets/resume/ -->
+            <a href="assets/resume/resume.pdf" class="btn btn-primary" download="Sourabh_Jala_Resume.pdf">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              View Academic Projects
+            </a>
+          </div>
+
+          <div class="hero-stats fade-in">
+            <div class="stat-item">
+              <span class="stat-number">Top 10–13</span>
+              <span class="stat-label">CTF Competition Rankings</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">7.9 / 10</span>
+              <span class="stat-label">Delhi University GPA</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">CVE Assessment</span>
+              <span class="stat-label">SMBGhost (CVE-2020-0796)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-in">
+          <div class="profile-card">
+            <div class="profile-ring">
+              <!-- Profile photo file: replace assets/images/profile-placeholder.svg with your photo -->
+              <img src="assets/images/skj.jpeg" alt="Sourabh Jala Profile Photo" class="profile-img" width="280" height="280">
+            </div>
+            <div class="floating-badge badge-top">
+              <span class="badge-icon">🛡️</span>
+              <span>VAPT &amp; Web Security</span>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span class="badge-icon">⚡</span>
+              <span>Network Pentesting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. ABOUT ME SECTION
+         ========================================================================= -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">BACKGROUND</span>
+          <h2 class="section-title">Professional Summary</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card fade-in">
+            <h3 class="about-card-title">
+              <span class="card-icon">🎯</span> Who I Am
+            </h3>
+            <p class="about-text">
+              I am a <strong>Cybersecurity student focused on VAPT and offensive security</strong>, with hands-on experience in web and network penetration testing, vulnerability assessment, and CTFs. I regularly participate in competitive CTF competitions, consistently achieving <strong>top 10–13 rankings</strong>.
+            </p>
+            <p class="about-text">
+              I am proficient with industry-standard tooling including <strong>Burp Suite, Nmap, Wireshark, ffuf, Splunk, and Kali Linux</strong>. My academic lab work spans assessing critical vulnerabilities like <em>CVE-2020-0796 (SMBGhost)</em>, building isolated VMware research environments, analyzing PCAP packet captures, and executing controlled web application privilege escalations using JWT flaw exploitation.
+            </p>
+
+            <div class="career-goal-box">
+              <h4 class="career-goal-heading">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                Objective
+              </h4>
+              <p class="career-goal-text">
+                "Seeking an entry-level VAPT / Penetration Tester role to leverage my hands-on experience in web and network assessments, vulnerability validation, and log/packet analysis to proactively defend enterprise systems."
+              </p>
+            </div>
+          </div>
+
+          <div class="about-side-card fade-in">
+            <h3 class="about-card-title">
+              <span class="card-icon">⚡</span> Core Domains &amp; Highlights
+            </h3>
+            <p class="text-muted">Specialized focus areas from my academic training and lab work:</p>
+            
+            <div class="interest-pills">
+              <span class="pill-badge">
+                <span class="pill-dot"></span> VAPT
+              </span>
+              <span class="pill-badge">
+                <span class="pill-dot"></span> Web Application Security
+              </span>
+              <span class="pill-badge">
+                <span class="pill-dot"></span> Network Security &amp; Pentesting
+              </span>
+              <span class="pill-badge">
+                <span class="pill-dot"></span> Vulnerability Assessment
+              </span>
+              <span class="pill-badge">
+                <span class="pill-dot"></span> Packet Analysis (PCAP)
+              </span>
+              <span class="pill-badge">
+                <span class="pill-dot"></span> CTF Competitions
+              </span>
+              <span class="pill-badge">
+                <span class="pill-dot"></span> Incident Investigation
+              </span>
+              <span class="pill-badge">
+                <span class="pill-dot"></span> Python &amp; Bash Scripting
+              </span>
+            </div>
+
+            <div class="quick-highlights">
+              <div class="highlight-row">
+                <span class="highlight-label">Location:</span>
+                <span class="highlight-val">Delhi, India</span>
+              </div>
+              <div class="highlight-row">
+                <span class="highlight-label">Email:</span>
+                <span class="highlight-val">skumarjala@gmail.com</span>
+              </div>
+              <div class="highlight-row">
+                <span class="highlight-label">Phone:</span>
+                <span class="highlight-val">+91-9953654487</span>
+              </div>
+              <div class="highlight-row">
+                <span class="highlight-label">Education:</span>
+                <span class="highlight-val">Delhi University &amp; YMCA</span>
+              </div>
+              <div class="highlight-row">
+                <span class="highlight-label">Target Role:</span>
+                <span class="highlight-val">Entry-Level VAPT / Penetration Tester</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. SKILLS SECTION
+         ========================================================================= -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">COMPETENCIES</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="section-divider"></div>
+          <p class="section-subtitle">
+            Core offensive security domains, networking protocols, programming languages, and industry tools.
+          </p>
+        </div>
+
+        <div class="skills-wrapper">
+          <!-- GROUP 1: DOMAINS, NETWORKING & SCRIPTING -->
+          <div class="skills-column fade-in">
+            <div class="skills-group-header">
+              <div class="group-icon">⚔️</div>
+              <div>
+                <h3 class="group-title">Domains &amp; Core Competencies</h3>
+                <p class="group-subtitle">VAPT, protocols, and automation capabilities</p>
+              </div>
+            </div>
+
+            <div class="skills-list">
+              <!-- Skill Item 1 -->
+              <div class="skill-card">
+                <div class="skill-meta">
+                  <span class="skill-name">VAPT &amp; Web Application Security</span>
+                  <span class="skill-level">Proficient (90%)</span>
+                </div>
+                <div class="progress-bar-bg" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Item 2 -->
+              <div class="skill-card">
+                <div class="skill-meta">
+                  <span class="skill-name">Network Security &amp; Penetration Testing</span>
+                  <span class="skill-level">Proficient (88%)</span>
+                </div>
+                <div class="progress-bar-bg" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="width: 88%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Item 3 -->
+              <div class="skill-card">
+                <div class="skill-meta">
+                  <span class="skill-name">Networking (TCP/IP, DNS, HTTP/HTTPS, Firewalls)</span>
+                  <span class="skill-level">Advanced (85%)</span>
+                </div>
+                <div class="progress-bar-bg" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Item 4 -->
+              <div class="skill-card">
+                <div class="skill-meta">
+                  <span class="skill-name">Scripting &amp; Automation (Python, Bash)</span>
+                  <span class="skill-level">Proficient (82%)</span>
+                </div>
+                <div class="progress-bar-bg" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="width: 82%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Item 5 -->
+              <div class="skill-card">
+                <div class="skill-meta">
+                  <span class="skill-name">Packet Analysis &amp; Traffic Inspection (PCAP)</span>
+                  <span class="skill-level">Proficient (85%)</span>
+                </div>
+                <div class="progress-bar-bg" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <!-- Skill Item 6 -->
+              <div class="skill-card">
+                <div class="skill-meta">
+                  <span class="skill-name">Incident Investigation &amp; Audit Log Analysis</span>
+                  <span class="skill-level">Competent (80%)</span>
+                </div>
+                <div class="progress-bar-bg" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- GROUP 2: SECURITY TOOLS -->
+          <div class="skills-column fade-in">
+            <div class="skills-group-header">
+              <div class="group-icon">🛠️</div>
+              <div>
+                <h3 class="group-title">Security Tools</h3>
+                <p class="group-subtitle">Hand-on tools from resume &amp; academic labs</p>
+              </div>
+            </div>
+
+            <div class="tools-grid">
+              <!-- Tool 1: Burp Suite -->
+              <div class="tool-card">
+                <div class="tool-icon-wrapper">
+                  <span class="tool-emoji">🕷️</span>
+                </div>
+                <div class="tool-info">
+                  <h4 class="tool-title">Burp Suite</h4>
+                  <p class="tool-desc">Proxying, HTTP request repeater, intruder, JWT &amp; auth testing</p>
+                  <span class="tool-pill">Proficient</span>
+                </div>
+              </div>
+
+              <!-- Tool 2: Nmap -->
+              <div class="tool-card">
+                <div class="tool-icon-wrapper">
+                  <span class="tool-emoji">🔍</span>
+                </div>
+                <div class="tool-info">
+                  <h4 class="tool-title">Nmap</h4>
+                  <p class="tool-desc">Host discovery, port enumeration, SMB/445 service auditing, NSE scripts</p>
+                  <span class="tool-pill">Expert</span>
+                </div>
+              </div>
+
+              <!-- Tool 3: Wireshark -->
+              <div class="tool-card">
+                <div class="tool-icon-wrapper">
+                  <span class="tool-emoji">🦈</span>
+                </div>
+                <div class="tool-info">
+                  <h4 class="tool-title">Wireshark</h4>
+                  <p class="tool-desc">Network traffic analysis, packet inspection, PCAP forensic triage</p>
+                  <span class="tool-pill">Advanced</span>
+                </div>
+              </div>
+
+              <!-- Tool 4: ffuf -->
+              <div class="tool-card">
+                <div class="tool-icon-wrapper">
+                  <span class="tool-emoji">⚡</span>
+                </div>
+                <div class="tool-info">
+                  <h4 class="tool-title">ffuf</h4>
+                  <p class="tool-desc">Fast web fuzzer, directory enumeration, hidden endpoint discovery</p>
+                  <span class="tool-pill">Proficient</span>
+                </div>
+              </div>
+
+              <!-- Tool 5: Nessus -->
+              <div class="tool-card">
+                <div class="tool-icon-wrapper">
+                  <span class="tool-emoji">🛡️</span>
+                </div>
+                <div class="tool-info">
+                  <h4 class="tool-title">Nessus</h4>
+                  <p class="tool-desc">Automated vulnerability scanning, compliance auditing &amp; CVE checks</p>
+                  <span class="tool-pill">Proficient</span>
+                </div>
+              </div>
+
+              <!-- Tool 6: Splunk -->
+              <div class="tool-card">
+                <div class="tool-icon-wrapper">
+                  <span class="tool-emoji">📊</span>
+                </div>
+                <div class="tool-info">
+                  <h4 class="tool-title">Splunk</h4>
+                  <p class="tool-desc">Log ingestion, SIEM monitoring, search queries, event correlation</p>
+                  <span class="tool-pill">Competent</span>
+                </div>
+              </div>
+
+              <!-- Tool 7: Kali Linux -->
+              <div class="tool-card">
+                <div class="tool-icon-wrapper">
+                  <span class="tool-emoji">🐧</span>
+                </div>
+                <div class="tool-info">
+                  <h4 class="tool-title">Kali Linux</h4>
+                  <p class="tool-desc">Primary offensive environment, shell scripting, toolchain orchestration</p>
+                  <span class="tool-pill">Daily Driver</span>
+                </div>
+              </div>
+
+              <!-- Tool 8: VMware Workstation -->
+              <div class="tool-card">
+                <div class="tool-icon-wrapper">
+                  <span class="tool-emoji">💻</span>
+                </div>
+                <div class="tool-info">
+                  <h4 class="tool-title">VMware Lab</h4>
+                  <p class="tool-desc">Isolated Kali Linux &ndash; Windows 10 target virtualization environments</p>
+                  <span class="tool-pill">Proficient</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. PROJECTS SECTION
+         ========================================================================= -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">ACADEMIC &amp; LAB PROJECTS</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-divider"></div>
+          <p class="section-subtitle">
+            Hands-on vulnerability assessments, offensive lab simulations, and incident investigations from my academic portfolio.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 1: SMBGhost -->
+          <article class="project-card fade-in" id="project-card-1"
+                   data-title="Windows SMBGhost Security Assessment And Exploitation"
+                   data-category="Vulnerability Assessment &amp; CVE Exploitation"
+                   data-description="Conducted a controlled security assessment of CVE-2020-0796 (SMBGhost) affecting SMBv3 on Windows 10. Built an isolated Kali Linux &ndash; Windows 10 VMware lab to perform host discovery, SMB/445 enumeration, vulnerability validation, and packet analysis using Nmap, Wireshark, and Python."
+                   data-tools="Nmap, Wireshark, Python, VMware, Kali Linux, Windows 10, SMBv3"
+                   data-methodology="Deployed an isolated VMware environment pairing a Kali Linux attack machine with an unpatched Windows 10 SMBv3 target. Executed host discovery and dedicated SMB port 445 enumeration via Nmap scripts, validated vulnerability presence, executed controlled test payloads via Python, and captured full network packet traffic in Wireshark."
+                   data-findings="Analyzed the SMBv3 compression vulnerability mechanism and reproduced the associated system crash behavior in a controlled environment, confirming remote unauthenticated impact."
+                   data-remediation="Documented comprehensive attack workflow, captured network traffic evidence, mapped vulnerability impact, and compiled detailed mitigation/hardening measures (disabling SMBv3 compression, blocking port 445 at firewall boundaries, and applying official Microsoft security patches)."
+                   data-medium="https://medium.com/@skumarjala">
+            <div class="project-card-top">
+              <span class="project-badge">CVE-2020-0796</span>
+              <span class="project-year">Academic Project</span>
+            </div>
+            <h3 class="project-card-title">Windows SMBGhost Security Assessment And Exploitation</h3>
+            <p class="project-card-desc">
+              Controlled assessment of CVE-2020-0796 affecting SMBv3 on Windows 10 in an isolated VMware lab with Nmap, Wireshark packet analysis, and Python validation.
+            </p>
+            <div class="project-tags">
+              <span class="tag">CVE-2020-0796</span>
+              <span class="tag">SMBv3</span>
+              <span class="tag">Nmap</span>
+              <span class="tag">Wireshark</span>
+              <span class="tag">Python</span>
+              <span class="tag">VMware</span>
+            </div>
+            <div class="project-card-footer">
+              <button class="btn btn-outline btn-modal-trigger" data-target="1" aria-haspopup="dialog">
+                View Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Enterprise Web App Pentest & Incident Analysis -->
+          <article class="project-card fade-in" id="project-card-2"
+                   data-title="Enterprise Web Application Penetration Testing And Incident Analysis"
+                   data-category="Web VAPT &amp; Incident Investigation"
+                   data-description="Conducted an end-to-end security assessment of a simulated enterprise environment, starting with web reconnaissance and directory enumeration on a custom application. Identified and exploited JWT-based authentication/authorization weaknesses to escalate from guest to administrative access, followed by controlled SSH access."
+                   data-tools="Burp Suite, ffuf, Wireshark, Linux Shell, SSH, Base64 Decoding, PCAP"
+                   data-methodology="Initiated full black-box web reconnaissance and directory fuzzing with ffuf on a custom enterprise web application. Analyzed and exploited JWT authentication/authorization flaws to escalate privileges from unprivileged guest to administrator. Established controlled SSH access, performed Linux filesystem and shell investigation, analyzed captured network traffic in Wireshark, and recovered forensic artifacts from PCAP files and backups."
+                   data-findings="Successfully escalated privileges via flawed JWT token verification to obtain administrative access and SSH credentials. Extracted and analyzed structured audit logs, utilizing Base64 decoding to complete the incident investigation and recover the final challenge evidence."
+                   data-remediation="Formulated remediation guidelines covering secure JWT signature validation (enforcing strong algorithms and secret keys), disabling weak authentication mechanisms, hardening SSH access, and instituting structured audit log monitoring."
+                   data-medium="https://medium.com/@skumarjala">
+            <div class="project-card-top">
+              <span class="project-badge">Web &amp; Incident Pentest</span>
+              <span class="project-year">Academic Project</span>
+            </div>
+            <h3 class="project-card-title">Enterprise Web App Penetration Testing &amp; Incident Analysis</h3>
+            <p class="project-card-desc">
+              End-to-end assessment with web recon, JWT authentication exploitation for admin escalation, SSH access, Linux shell investigation, PCAP analysis, and Base64 log triage.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Burp Suite</span>
+              <span class="tag">JWT Escalation</span>
+              <span class="tag">ffuf</span>
+              <span class="tag">Wireshark</span>
+              <span class="tag">Incident Analysis</span>
+              <span class="tag">Linux Shell</span>
+            </div>
+            <div class="project-card-footer">
+              <button class="btn btn-outline btn-modal-trigger" data-target="2" aria-haspopup="dialog">
+                View Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: CTF Competitions & Security Labs -->
+          <article class="project-card fade-in" id="project-card-3"
+                   data-title="Competitive CTF Challenges &amp; Security Lab Engagements"
+                   data-category="Offensive Security / CTF"
+                   data-description="Regular hands-on participation in competitive Capture The Flag (CTF) challenges and security labs, achieving top 10–13 rankings across multi-disciplinary offensive scenarios."
+                   data-tools="Kali Linux, Burp Suite, Nmap, Wireshark, Python, Bash, ffuf"
+                   data-methodology="Applied structured offensive methodologies to solve time-sensitive challenges in web application security, network protocol exploitation, privilege escalation, log parsing, and cryptographic decoding."
+                   data-findings="Secured top 10–13 leaderboard placements by successfully executing rapid web fuzzing, bypassing broken authorization, cracking password hashes, and reconstructing network packets."
+                   data-remediation="Maintained comprehensive lab documentation and write-ups highlighting defensive countermeasures for each exploited vulnerability class."
+                   data-medium="https://medium.com/@skumarjala">
+            <div class="project-card-top">
+              <span class="project-badge">Top 10–13 CTF</span>
+              <span class="project-year">2023 &ndash; Present</span>
+            </div>
+            <h3 class="project-card-title">CTF Competitions &amp; Security Lab Engagements</h3>
+            <p class="project-card-desc">
+              Regular hands-on practice in competitive security labs and CTFs, consistently placing in top 10–13 rankings through rapid enumeration and exploit execution.
+            </p>
+            <div class="project-tags">
+              <span class="tag">CTF Top 10–13</span>
+              <span class="tag">Web Exploits</span>
+              <span class="tag">Network Triage</span>
+              <span class="tag">Kali Linux</span>
+            </div>
+            <div class="project-card-footer">
+              <button class="btn btn-outline btn-modal-trigger" data-target="3" aria-haspopup="dialog">
+                View Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: Python & Bash VAPT Automation -->
+          <article class="project-card fade-in" id="project-card-4"
+                   data-title="Network Recon &amp; Packet Analysis Automation Toolkit"
+                   data-category="Scripting &amp; Tooling"
+                   data-description="Custom Python and Bash scripts engineered to automate target port enumeration, HTTP header audits, and Wireshark PCAP packet extraction during lab assessments."
+                   data-tools="Python 3, Bash, Nmap API, Scapy, Wireshark, Linux Shell"
+                   data-methodology="Developed modular automation scripts to eliminate repetitive reconnaissance steps, automatically format Nmap output, and parse structured logs containing Base64 encoded payloads."
+                   data-findings="Streamlined data collection workflow, accelerating incident analysis and evidence extraction across lab environments."
+                   data-remediation="Ensured scripts generate structured, audit-ready markdown reports documenting findings, proof of concepts, and remediation advisories."
+                   data-medium="https://medium.com/@skumarjala">
+            <div class="project-card-top">
+              <span class="project-badge">Scripting Lab</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-card-title">Network Recon &amp; Packet Analysis Automation Toolkit</h3>
+            <p class="project-card-desc">
+              Custom Python and Bash scripts automating port discovery, header validation, PCAP packet extraction, and Base64 log analysis for rapid security assessments.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Bash</span>
+              <span class="tag">Nmap API</span>
+              <span class="tag">PCAP</span>
+              <span class="tag">Log Parsing</span>
+            </div>
+            <div class="project-card-footer">
+              <button class="btn btn-outline btn-modal-trigger" data-target="4" aria-haspopup="dialog">
+                View Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT MODAL POPUP -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal-content" role="document">
+        <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+        <div class="modal-header">
+          <span class="modal-category" id="modal-category">Category</span>
+          <h2 class="modal-title" id="modal-title">Project Title</h2>
+          <div class="modal-tools" id="modal-tools"></div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-section">
+            <h3 class="modal-section-heading">📌 Project Overview</h3>
+            <p id="modal-desc" class="modal-text"></p>
+          </div>
+
+          <div class="modal-section">
+            <h3 class="modal-section-heading">🔍 VAPT Methodology</h3>
+            <p id="modal-methodology" class="modal-text"></p>
+          </div>
+
+          <div class="modal-section">
+            <h3 class="modal-section-heading">⚠️ Findings &amp; Exploitation</h3>
+            <p id="modal-findings" class="modal-text"></p>
+          </div>
+
+          <div class="modal-section">
+            <h3 class="modal-section-heading">🛡️ Remediation &amp; Mitigation</h3>
+            <p id="modal-remediation" class="modal-text"></p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a href="#" id="modal-medium" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+            </svg>
+            Read Write-up on Medium
+          </a>
+          <button class="btn btn-secondary modal-close-btn" id="modal-close-btn">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         6. EDUCATION & CERTIFICATIONS SECTION
+         ========================================================================= -->
+    <section class="certifications-section" id="education">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">CREDENTIALS</span>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+          <div class="section-divider"></div>
+          <p class="section-subtitle">
+            Formal degrees, specialized ethical hacking coursework, and industry validations from my resume.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- EDUCATION 1: YMCA -->
+          <div class="cert-card fade-in">
+            <div class="cert-icon-container">
+              <span class="cert-emoji">🎓</span>
+            </div>
+            <div class="cert-details">
+              <span class="cert-org">YMCA</span>
+              <h3 class="cert-name">Cybersecurity And Ethical Hacker</h3>
+              <p class="cert-desc">Intensive program covering network security, penetration testing methodologies, Linux commands, vulnerability assessment, and offensive security tooling.</p>
+              <div class="cert-meta">
+                <span class="cert-date">2023 &ndash; 2024 &bull; <strong>GPA: 7.5 / 10</strong></span>
+                <span class="">YMCA Certified</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- EDUCATION 2: Delhi University -->
+          <div class="cert-card fade-in">
+            <div class="cert-icon-container">
+              <span class="cert-emoji">🏛️</span>
+            </div>
+            <div class="cert-details">
+              <span class="cert-org">Delhi University</span>
+              <h3 class="cert-name">Bachelor's Degree</h3>
+              <p class="cert-desc">Comprehensive undergraduate degree program developing core analytical, computing, and problem-solving foundations.</p>
+              <div class="cert-meta">
+                <span class="cert-date">2023 &ndash; 2026 &bull; <strong>GPA: 7.9 / 10</strong></span>
+                <span class="">Completed</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CERTIFICATION 1: YMCA -->
+          <div class="cert-card fade-in">
+            <div class="cert-icon-container">
+              <span class="cert-emoji">🛡️</span>
+            </div>
+            <div class="cert-details">
+              <span class="cert-org">YMCA</span>
+              <h3 class="cert-name">CyberSecurity And Ethical Hacker Certification</h3>
+              <p class="cert-desc">Verified certification covering practical penetration testing, ethical hacking fundamentals, and hands-on laboratory exercises.</p>
+              <div class="cert-meta">
+                <span class="cert-date">Credential Verified</span>
+                <span class="">Issued by YMCA</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CERTIFICATION 2: Tutedude -->
+          <div class="cert-card fade-in">
+            <div class="cert-icon-container">
+              <span class="cert-emoji">📜</span>
+            </div>
+            <div class="cert-details">
+              <span class="cert-org">Tutedude</span>
+              <h3 class="cert-name">Cyber Security Certification</h3>
+              <p class="cert-desc">Practical grounding in cybersecurity concepts, network defense architectures, web vulnerabilities, and security best practices.</p>
+              <div class="cert-meta">
+                <span class="cert-date">Credential Verified</span>
+                <span class="">Issued by Tutedude</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. RESUME SECTION
+         ========================================================================= -->
+    <section class="resume-section" id="resume">
+      <div class="container text-center">
+        <div class="resume-box fade-in">
+          <div class="resume-icon">📄</div>
+          <span class="section-tag">CURRICULUM VITAE</span>
+          <h2 class="section-title">Ready for Review</h2>
+          <p class="resume-desc">
+            Seeking an entry-level VAPT or Penetration Tester role in Delhi, India or remote. My resume details my academic credentials, GPA, CVE assessment projects, and technical skills in Burp Suite, Nmap, Wireshark, and ffuf.
+          </p>
+          <div class="resume-actions">
+            <!-- Link to assets/resume/resume.pdf -->
+            <a href="assets/resume/resume.pdf" class="btn btn-primary btn-large" download="Sourabh_Jala_Resume.pdf">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Full Resume (PDF)
+            </a>
+          </div>
+          <p class="resume-note">Sourabh Jala &bull; Delhi, India &bull; skumarjala@gmail.com &bull; +91-9953654487</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. CONTACT SECTION
+         ========================================================================= -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2 class="section-title">Connect &amp; Collaborate</h2>
+          <div class="section-divider"></div>
+          <p class="section-subtitle">
+            Have an open entry-level VAPT role, security internship, or vulnerability assessment inquiry? Feel free to reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Contact Form with Formsubmit.co pointing to skumarjala@gmail.com -->
+          <div class="contact-card form-card fade-in">
+            <h3 class="contact-box-title">Send a Direct Message</h3>
+            <form action="https://formsubmit.co/skumarjala@gmail.com" method="POST" class="contact-form" id="contact-form">
+              <!-- FormSubmit config -->
+              <input type="hidden" name="_subject" value="New Portfolio Message for Sourabh Jala (VAPT)">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Recruiter / Hiring Manager" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="e.g. recruiter@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" rows="5" class="form-input" placeholder="Hello Sourabh, we reviewed your VAPT projects and would like to discuss..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- Contact Details & Social Links -->
+          <div class="contact-info-column fade-in">
+            <div class="contact-card info-card">
+              <h3 class="contact-box-title">Contact Information</h3>
+              <p class="text-muted">Direct contact channels based in Delhi, India:</p>
+
+              <div class="info-list">
+                <!-- Email -->
+                <a href="mailto:skumarjala@gmail.com" class="info-link">
+                  <div class="info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Email</span>
+                    <span class="info-val">skumarjala@gmail.com</span>
+                  </div>
+                </a>
+
+                <!-- Phone -->
+                <a href="tel:+919953654487" class="info-link">
+                  <div class="info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Phone</span>
+                    <span class="info-val">+91-9953654487</span>
+                  </div>
+                </a>
+
+                <!-- Location -->
+                <div class="info-link">
+                  <div class="info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Location</span>
+                    <span class="info-val">Delhi, India</span>
+                  </div>
+                </div>
+
+                <!-- LinkedIn -->
+                <!-- REPLACE: Update with your exact LinkedIn profile link -->
+                <a href="https://www.linkedin.com/in/sourabh-kumar-jala/" target="_blank" rel="noopener noreferrer" class="info-link">
+                  <div class="info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m1.37 9.74v-8.37H5.09v8.37h2.74z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">LinkedIn</span>
+                    <span class="info-val">Connect on LinkedIn &rarr;</span>
+                  </div>
+                </a>
+
+                <!-- Medium -->
+                <!-- REPLACE: Update with your exact Medium profile link -->
+                <a href="https://medium.com/@skumarjala" target="_blank" rel="noopener noreferrer" class="info-link">
+                  <div class="info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Medium</span>
+                    <span class="info-val">Read Write-ups on Medium &rarr;</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       9. FOOTER
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <a href="#hero" class="footer-brand">
+          <span class="brand-bracket">&lt;</span>
+          <span class="brand-name">Sourabh Jala</span>
+          <span class="brand-bracket">/&gt;</span>
+        </a>
+        <p class="footer-copy">
+          &copy; 2025 Sourabh Jala. Delhi, India &bull; VAPT &amp; Offensive Security.
+        </p>
+      </div>
+
+      <div class="footer-socials">
+        <!-- Email -->
+        <a href="mailto:skumarjala@gmail.com" class="social-icon-btn" aria-label="Email Sourabh Jala">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+        <!-- Phone -->
+        <a href="tel:+919953654487" class="social-icon-btn" aria-label="Call Sourabh Jala">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </a>
+        <!-- LinkedIn -->
+        <!-- REPLACE: Update with your exact LinkedIn profile link -->
+        <a href="https://www.linkedin.com/in/sourabh-kumar-jala/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m1.37 9.74v-8.37H5.09v8.37h2.74z"/>
+          </svg>
+        </a>
+        <!-- Medium -->
+        <!-- REPLACE: Update with your exact Medium profile link -->
+        <a href="https://medium.com/@skumarjala" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Medium Profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       10. KALI LINUX TERMINAL CHATBOT
+       ========================================================================= -->
+  <!-- Floating Launcher Button -->
+  <button id="terminal-launcher" class="terminal-launcher" aria-label="Open Kali Linux Terminal Assistant" title="Open Kali Linux Terminal">
+    <span class="launcher-pulse"></span>
+    <span class="launcher-icon">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="4 17 10 11 4 5"></polyline>
+        <line x1="12" y1="19" x2="20" y2="19"></line>
+      </svg>
+    </span>
+    <span class="launcher-text">Kali Bot</span>
+  </button>
+
+  <!-- Interactive Terminal Window Widget -->
+  <aside id="terminal-window" class="terminal-window" aria-hidden="true" role="dialog" aria-label="Kali Linux Terminal Chatbot">
+    <div class="terminal-header">
+      <div class="terminal-controls">
+        <button class="term-btn term-close" id="term-close" title="Close" aria-label="Close Terminal"></button>
+        <button class="term-btn term-minimize" id="term-min" title="Minimize" aria-label="Minimize Terminal"></button>
+        <button class="term-btn term-maximize" id="term-max" title="Maximize" aria-label="Maximize Terminal"></button>
+      </div>
+      <div class="terminal-title">
+        <span class="term-dragon-icon">🐉</span>
+        <span>sourabh@kali: ~ (bash)</span>
+      </div>
+      <div class="terminal-status">
+        <span class="term-status-dot"></span>
+        <span>ONLINE</span>
+      </div>
+    </div>
+
+    <div class="terminal-body" id="terminal-body">
+      <!-- Terminal Output Feed -->
+      <div class="terminal-logs" id="terminal-logs"></div>
+
+      <!-- Quick Command Chips -->
+      <div class="terminal-chips">
+        <span class="chip-label">Quick:</span>
+        <button type="button" class="term-chip" data-cmd="whoami">whoami</button>
+      </div>
+
+      <!-- Interactive Input Line -->
+      <form id="terminal-form" class="terminal-input-row" autocomplete="off">
+        <label for="terminal-input" class="term-prompt">
+          <span class="term-user">sourabh㉿kali</span><span class="term-colon">:</span><span class="term-path">~</span><span class="term-dollar">$</span>
+        </label>
+        <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" placeholder="Type a command or ask a question (e.g. 'whoami', 'skills', 'help')...">
+        <button type="submit" class="term-submit-btn" aria-label="Execute command">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="back-to-top" aria-label="Scroll back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
